@@ -196,7 +196,6 @@
     (ok payment-id)
   )
 )
-
 ;; Payment Processing Functions
 (define-public (process-payment (payment-id (string-ascii 100)))
   (let (
