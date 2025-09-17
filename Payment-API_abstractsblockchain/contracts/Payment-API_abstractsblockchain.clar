@@ -250,7 +250,6 @@
     (ok true)
   )
 )
-
 ;; Settlement Functions
 (define-public (create-settlement-batch 
   (merchant-id (string-ascii 50))
