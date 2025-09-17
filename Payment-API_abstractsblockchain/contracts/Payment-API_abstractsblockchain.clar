@@ -319,7 +319,6 @@
     (ok true)
   )
 )
-
 ;; Refund Functions
 (define-public (process-refund 
   (payment-id (string-ascii 100))
