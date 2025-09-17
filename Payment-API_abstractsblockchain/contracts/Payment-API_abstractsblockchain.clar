@@ -103,7 +103,6 @@
   ;; Use transaction count as time approximation
   (var-get payment-counter)
 )
-
 ;; Merchant Management Functions
 (define-public (register-merchant 
   (merchant-id (string-ascii 50))
