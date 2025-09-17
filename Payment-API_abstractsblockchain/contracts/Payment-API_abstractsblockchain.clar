@@ -148,7 +148,6 @@
     (ok true)
   )
 )
-
 ;; Payment Creation Functions
 (define-public (create-payment
   (payment-id (string-ascii 100))
