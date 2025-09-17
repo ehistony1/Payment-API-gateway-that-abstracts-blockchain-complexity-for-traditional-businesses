@@ -224,7 +224,6 @@
         processed-at: (some current-period)
       })
     )
-    
     ;; Update merchant balance (pending settlement)
     (let ((balance (unwrap! (map-get? merchant-balances { merchant-id: merchant-id }) ERR-MERCHANT-NOT-REGISTERED)))
       (map-set merchant-balances
