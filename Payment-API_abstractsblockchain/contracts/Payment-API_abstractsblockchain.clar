@@ -59,7 +59,6 @@
     refund-reason: (optional (string-ascii 200))
   }
 )
-
 ;; Customer payment addresses (for anonymous payments)
 (define-map payment-addresses
   { payment-id: (string-ascii 100) }
