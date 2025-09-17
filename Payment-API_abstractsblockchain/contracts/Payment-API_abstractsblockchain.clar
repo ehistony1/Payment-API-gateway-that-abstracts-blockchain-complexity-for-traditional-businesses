@@ -388,7 +388,6 @@
     contract-balance: (var-get contract-balance)
   }
 )
-
 ;; Verify payment status for external APIs
 (define-read-only (verify-payment-status (payment-id (string-ascii 100)))
   (match (map-get? payments { payment-id: payment-id })
